@@ -1,0 +1,4 @@
+Controller\gestionInventario.class
+Model\producto.class
+Main\Gestion_productos_GM.class
+View\menu.class
